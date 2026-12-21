@@ -1,5 +1,5 @@
 // 오프라인에서도 열리도록 앱 파일을 캐시합니다. 앱을 고쳐 올리면 CACHE 숫자를 올려 주세요.
-const CACHE = 'planner-v1';
+const CACHE = 'planner-v6';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
